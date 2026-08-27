@@ -19,7 +19,7 @@ app.add_middleware(
 )
 
 # Initialize Gemini Client (Make sure GEMINI_API_KEY is set or replace with your key)
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6Kzy0OHVxhmyIoXZLyYVxbzkOcgm0fwn1y3MaXyL2z6dQ"))
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY", ""))
 
 def enhance_image_for_ocr(image_bytes: bytes) -> Image.Image:
     """
